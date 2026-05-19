@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="lk.orm.project01.controller.LoginController"
+            prefHeight="400.0" prefWidth="520.0"
+            style="-fx-background-color: #1a1a2e;">
+
+    <VBox alignment="CENTER" spacing="20"
+          AnchorPane.topAnchor="0" AnchorPane.bottomAnchor="0"
+          AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0">
+
+        <padding><Insets top="40" bottom="40" left="80" right="80"/></padding>
+
+        <!-- Title -->
+        <Label text="Serenity Mental Health" style="-fx-text-fill: #e94560; -fx-font-size: 22px; -fx-font-weight: bold;"/>
+        <Label text="Therapy Center System"  style="-fx-text-fill: #a8dadc; -fx-font-size: 16px;"/>
+
+        <Separator style="-fx-background-color: #e94560;"/>
+
+        <!-- Username -->
+        <VBox spacing="5">
+            <Label text="Username" style="-fx-text-fill: #a8dadc;"/>
+            <TextField fx:id="txtUsername" promptText="Enter username"
+                       style="-fx-background-color: #16213e; -fx-text-fill: white; -fx-border-color: #e94560; -fx-border-radius: 4; -fx-background-radius: 4;"
+                       prefHeight="36"/>
+        </VBox>
+
+        <!-- Password -->
+        <VBox spacing="5">
+            <Label text="Password" style="-fx-text-fill: #a8dadc;"/>
+            <PasswordField fx:id="txtPassword" promptText="Enter password"
+                           style="-fx-background-color: #16213e; -fx-text-fill: white; -fx-border-color: #e94560; -fx-border-radius: 4; -fx-background-radius: 4;"
+                           prefHeight="36"/>
+            <TextField fx:id="txtPasswordVisible" promptText="Enter password"
+                       style="-fx-background-color: #16213e; -fx-text-fill: white; -fx-border-color: #e94560; -fx-border-radius: 4; -fx-background-radius: 4;"
+                       prefHeight="36" visible="false" managed="false"/>
+            <CheckBox fx:id="chkShowPassword" text="Show Password"
+                      style="-fx-text-fill: #a8dadc;"
+                      onAction="#onTogglePassword"/>
+        </VBox>
+
+        <!-- Error Label -->
+        <Label fx:id="lblError" text="" style="-fx-text-fill: #e94560; -fx-font-size: 12px;"/>
+
+        <!-- Login Button -->
+        <Button fx:id="btnLogin" text="LOGIN" onAction="#onLogin"
+                prefWidth="200" prefHeight="40"
+                style="-fx-background-color: #e94560; -fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 14px; -fx-background-radius: 6; -fx-cursor: hand;"/>
+
+    </VBox>
+</AnchorPane>

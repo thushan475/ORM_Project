@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="lk.orm.project01.controller.TherapyProgrammeController"
+            prefHeight="520.0" prefWidth="680.0"
+            style="-fx-background-color: #1a1a2e;">
+
+    <VBox spacing="12" AnchorPane.topAnchor="10" AnchorPane.bottomAnchor="10"
+          AnchorPane.leftAnchor="10" AnchorPane.rightAnchor="10">
+
+        <Label text="Therapy Programme Management"
+               style="-fx-text-fill: #e94560; -fx-font-size: 18px; -fx-font-weight: bold;"/>
+
+        <GridPane hgap="10" vgap="8"
+                  style="-fx-background-color: #16213e; -fx-padding: 15; -fx-background-radius: 8;">
+            <columnConstraints>
+                <ColumnConstraints minWidth="120" prefWidth="120"/>
+                <ColumnConstraints hgrow="ALWAYS"/>
+                <ColumnConstraints minWidth="120" prefWidth="120"/>
+                <ColumnConstraints hgrow="ALWAYS"/>
+            </columnConstraints>
+
+            <Label text="Programme ID:"  style="-fx-text-fill: #a8dadc;" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+            <TextField fx:id="txtProgrammeId" promptText="e.g. MT1001"
+                       style="-fx-background-color: #0f3460; -fx-text-fill: white;"
+                       GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+
+            <Label text="Name:"          style="-fx-text-fill: #a8dadc;" GridPane.columnIndex="2" GridPane.rowIndex="0"/>
+            <TextField fx:id="txtName"   promptText="Programme name"
+                       style="-fx-background-color: #0f3460; -fx-text-fill: white;"
+                       GridPane.columnIndex="3" GridPane.rowIndex="0"/>
+
+            <Label text="Duration:"      style="-fx-text-fill: #a8dadc;" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+            <TextField fx:id="txtDuration" promptText="e.g. 12 weeks"
+                       style="-fx-background-color: #0f3460; -fx-text-fill: white;"
+                       GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+
+            <Label text="Fee (LKR):"     style="-fx-text-fill: #a8dadc;" GridPane.columnIndex="2" GridPane.rowIndex="1"/>
+            <TextField fx:id="txtFee"    promptText="e.g. 80000"
+                       style="-fx-background-color: #0f3460; -fx-text-fill: white;"
+                       GridPane.columnIndex="3" GridPane.rowIndex="1"/>
+
+            <Label text="Description:"   style="-fx-text-fill: #a8dadc;" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+            <TextArea fx:id="txtDescription" promptText="Programme description..."
+                      prefHeight="70" wrapText="true"
+                      style="-fx-background-color: #0f3460; -fx-text-fill: white;"
+                      GridPane.columnIndex="1" GridPane.rowIndex="2"
+                      GridPane.columnSpan="3"/>
+        </GridPane>
+
+        <HBox spacing="10">
+            <Button text="Save"   onAction="#onSave"
+                    style="-fx-background-color: #2ecc71; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 5; -fx-cursor: hand;" prefWidth="90"/>
+            <Button text="Update" onAction="#onUpdate"
+                    style="-fx-background-color: #3498db; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 5; -fx-cursor: hand;" prefWidth="90"/>
+            <Button text="Delete" onAction="#onDelete"
+                    style="-fx-background-color: #e74c3c; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 5; -fx-cursor: hand;" prefWidth="90"/>
+            <Button text="Clear"  onAction="#onClear"
+                    style="-fx-background-color: #95a5a6; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 5; -fx-cursor: hand;" prefWidth="90"/>
+        </HBox>
+
+        <TableView fx:id="tblProgrammes" VBox.vgrow="ALWAYS"
+                   style="-fx-background-color: #16213e;">
+            <columns>
+                <TableColumn fx:id="colId"       text="ID"       prefWidth="80"/>
+                <TableColumn fx:id="colName"     text="Name"     prefWidth="220"/>
+                <TableColumn fx:id="colDuration" text="Duration" prefWidth="120"/>
+                <TableColumn fx:id="colFee"      text="Fee (LKR)" prefWidth="120"/>
+            </columns>
+            <placeholder>
+                <Label text="No programmes found." style="-fx-text-fill: #666;"/>
+            </placeholder>
+        </TableView>
+
+    </VBox>
+</AnchorPane>
