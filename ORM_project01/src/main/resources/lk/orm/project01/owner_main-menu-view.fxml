@@ -10,7 +10,6 @@
             prefHeight="600.0" prefWidth="900.0"
             style="-fx-background-color: #1a1a2e;">
 
-    <!-- ===== LEFT SIDEBAR ===== -->
     <left>
         <VBox spacing="8" prefWidth="200"
               style="-fx-background-color: #16213e; -fx-padding: 20;">
@@ -25,7 +24,6 @@
 
             <Separator style="-fx-background-color: #333;"/>
 
-            <!-- Navigation Buttons -->
             <Button fx:id="btnPatients"   text="👤  Patients"         onAction="#onPatients"
                     prefWidth="180" style="-fx-background-color: #0f3460; -fx-text-fill: white; -fx-alignment: CENTER_LEFT; -fx-padding: 10; -fx-background-radius: 6; -fx-cursor: hand;"/>
             <Button fx:id="btnTherapists" text="🩺  Therapists"       onAction="#onTherapists"
@@ -47,7 +45,6 @@
         </VBox>
     </left>
 
-    <!-- ===== CONTENT AREA ===== -->
     <center>
         <AnchorPane fx:id="contentPane"
                     style="-fx-background-color: #1a1a2e; -fx-padding: 20;">

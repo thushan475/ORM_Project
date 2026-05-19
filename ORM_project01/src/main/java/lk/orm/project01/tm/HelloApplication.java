@@ -8,16 +8,6 @@ import lk.orm.project01.util.DatabaseSeeder;
 
 import java.io.IOException;
 
-/**
- * HelloApplication — JavaFX Application entry point.
- *
- * On startup:
- *  1. Seeds the database with default admin user and therapy programmes.
- *  2. Loads the Login screen.
- *
- * The Launcher class calls Application.launch() to avoid
- * module-path issues with JavaFX.
- */
 public class HelloApplication extends Application {
 
     @Override

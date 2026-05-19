@@ -16,7 +16,6 @@
         <Label text="User Account Management"
                style="-fx-text-fill: #e94560; -fx-font-size: 18px; -fx-font-weight: bold;"/>
 
-        <!-- Register New User -->
         <TitledPane text="Register New User" expanded="true"
                     style="-fx-text-fill: #a8dadc; -fx-background-color: #16213e;">
             <GridPane hgap="10" vgap="8" style="-fx-padding: 10;">
@@ -63,7 +62,7 @@
             </GridPane>
         </TitledPane>
 
-        <!-- Change Password -->
+
         <TitledPane text="Change Password" expanded="false"
                     style="-fx-text-fill: #a8dadc; -fx-background-color: #16213e;">
             <GridPane hgap="10" vgap="8" style="-fx-padding: 10;">

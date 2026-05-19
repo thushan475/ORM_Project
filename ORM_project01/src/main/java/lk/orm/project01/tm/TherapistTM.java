@@ -22,7 +22,6 @@ public class TherapistTM {
         this.availability   = new SimpleStringProperty(availability);
     }
 
-    // ---- Property Getters (required by TableView) ----
 
     public StringProperty therapistIdProperty()    { return therapistId; }
     public StringProperty nameProperty()           { return name; }
@@ -30,8 +29,6 @@ public class TherapistTM {
     public StringProperty phoneProperty()          { return phone; }
     public StringProperty emailProperty()          { return email; }
     public StringProperty availabilityProperty()   { return availability; }
-
-    // ---- Value Getters ----
 
     public String getTherapistId()    { return therapistId.get(); }
     public String getName()           { return name.get(); }

@@ -25,8 +25,6 @@ public class TherapySessionTM {
         this.status        = new SimpleStringProperty(status);
     }
 
-    // ---- Property Getters ----
-
     public StringProperty sessionIdProperty()     { return sessionId; }
     public StringProperty sessionDateProperty()   { return sessionDate; }
     public StringProperty sessionTimeProperty()   { return sessionTime; }
@@ -35,7 +33,7 @@ public class TherapySessionTM {
     public StringProperty programmeNameProperty() { return programmeName; }
     public StringProperty statusProperty()        { return status; }
 
-    // ---- Value Getters ----
+
 
     public String getSessionId()     { return sessionId.get(); }
     public String getSessionDate()   { return sessionDate.get(); }

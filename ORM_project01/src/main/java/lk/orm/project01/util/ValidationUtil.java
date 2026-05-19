@@ -4,47 +4,24 @@ import java.util.regex.Pattern;
 
 public class ValidationUtil {
 
-    // ---- Regex Patterns ----
-
-    /** Standard email pattern */
     private static final Pattern EMAIL_PATTERN =
         Pattern.compile("^[a-zA-Z0-9._%+\\-]+@[a-zA-Z0-9.\\-]+\\.[a-zA-Z]{2,}$");
 
-    /**
-     * Sri Lankan phone numbers:
-     *  - Starts with 0 followed by 9 digits (local format)
-     *  - Or +94 followed by 9 digits (international format)
-     */
     private static final Pattern SL_PHONE_PATTERN =
         Pattern.compile("^(\\+94|0)[0-9]{9}$");
 
-    /**
-     * Password strength:
-     *  - Minimum 8 characters
-     *  - At least one uppercase letter
-     *  - At least one lowercase letter
-     *  - At least one digit
-     *  - At least one special character
-     */
     private static final Pattern PASSWORD_PATTERN =
         Pattern.compile("^(?=.*[a-z])(?=.*[A-Z])(?=.*\\d)(?=.*[@$!%*?&])[A-Za-z\\d@$!%*?&]{8,}$");
 
-    /**
-     * Sri Lankan NIC:
-     *  - Old format: 9 digits followed by V or X (case-insensitive)
-     *  - New format: 12 digits
-     */
     private static final Pattern NIC_PATTERN =
         Pattern.compile("^([0-9]{9}[vVxX]|[0-9]{12})$");
 
-    /** Alphanumeric ID pattern (e.g., P001, T001, MT1001) */
     private static final Pattern ID_PATTERN =
         Pattern.compile("^[A-Za-z0-9]+$");
 
-    // Private constructor — utility class
+
     private ValidationUtil() {}
 
-    // ---- Validation Methods ----
 
     /**
      * Validates an email address.
