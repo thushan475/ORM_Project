@@ -8,7 +8,6 @@ public class TherapistDTO {
     private String email;
     private String availability;
 
-    // ---- Constructors ----
 
     public TherapistDTO() {}
 

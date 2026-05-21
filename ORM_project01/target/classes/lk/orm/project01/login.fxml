@@ -17,13 +17,11 @@
 
         <padding><Insets top="40" bottom="40" left="80" right="80"/></padding>
 
-        <!-- Title -->
         <Label text="Serenity Mental Health" style="-fx-text-fill: #e94560; -fx-font-size: 22px; -fx-font-weight: bold;"/>
         <Label text="Therapy Center System"  style="-fx-text-fill: #a8dadc; -fx-font-size: 16px;"/>
 
         <Separator style="-fx-background-color: #e94560;"/>
 
-        <!-- Username -->
         <VBox spacing="5">
             <Label text="Username" style="-fx-text-fill: #a8dadc;"/>
             <TextField fx:id="txtUsername" promptText="Enter username"
@@ -31,7 +29,6 @@
                        prefHeight="36"/>
         </VBox>
 
-        <!-- Password -->
         <VBox spacing="5">
             <Label text="Password" style="-fx-text-fill: #a8dadc;"/>
             <PasswordField fx:id="txtPassword" promptText="Enter password"
@@ -44,8 +41,6 @@
                       style="-fx-text-fill: #a8dadc;"
                       onAction="#onTogglePassword"/>
         </VBox>
-
-        <!-- Error Label -->
         <Label fx:id="lblError" text="" style="-fx-text-fill: #e94560; -fx-font-size: 12px;"/>
 
         <!-- Login Button -->

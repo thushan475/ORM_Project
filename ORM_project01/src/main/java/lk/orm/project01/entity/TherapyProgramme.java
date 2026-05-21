@@ -35,7 +35,6 @@ public class TherapyProgramme {
     @OneToMany(mappedBy = "therapyProgramme", cascade = CascadeType.ALL, fetch = FetchType.LAZY, orphanRemoval = true)
     private List<TherapySession> therapySessions = new ArrayList<>();
 
-    // ---- Constructors ----
 
     public TherapyProgramme() {}
 
@@ -48,7 +47,6 @@ public class TherapyProgramme {
         this.fee = fee;
     }
 
-    // ---- Getters & Setters ----
 
     public String getProgrammeId() { return programmeId; }
     public void setProgrammeId(String programmeId) { this.programmeId = programmeId; }
