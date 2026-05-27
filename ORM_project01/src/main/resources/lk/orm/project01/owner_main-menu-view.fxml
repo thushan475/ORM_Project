@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="lk.orm.project01.controller.MainMenuController"
+            prefHeight="600.0" prefWidth="900.0"
+            style="-fx-background-color: #e8f5e9;">
+
+    <left>
+        <VBox spacing="8" prefWidth="200"
+              style="-fx-background-color: #008080; -fx-padding: 20;">
+
+            <Label text="SERENITY" style="-fx-text-fill: white; -fx-font-size: 18px; -fx-font-weight: bold;"/>
+            <Label text="Therapy Center" style="-fx-text-fill: white; -fx-font-size: 12px;"/>
+
+            <Separator style="-fx-background-color: white;" VBox.margin="$insets"/>
+
+            <Label fx:id="lblWelcome" text="Welcome" style="-fx-text-fill: white; -fx-font-size: 13px;"/>
+            <Label fx:id="lblRole"    text="Role: —"  style="-fx-text-fill: white; -fx-font-size: 11px;"/>
+
+            <Separator style="-fx-background-color: rgba(255,255,255,0.3);"/>
+
+            <Button fx:id="btnPatients"   text="👤  Patients"         onAction="#onPatients"
+                    prefWidth="180" style="-fx-background-color: #005555; -fx-text-fill: white; -fx-alignment: CENTER_LEFT; -fx-padding: 10; -fx-background-radius: 6; -fx-cursor: hand;"/>
+            <Button fx:id="btnTherapists" text="🩺  Therapists"       onAction="#onTherapists"
+                    prefWidth="180" style="-fx-background-color: #005555; -fx-text-fill: white; -fx-alignment: CENTER_LEFT; -fx-padding: 10; -fx-background-radius: 6; -fx-cursor: hand;"/>
+            <Button fx:id="btnProgrammes" text="📋  Programmes"       onAction="#onProgrammes"
+                    prefWidth="180" style="-fx-background-color: #005555; -fx-text-fill: white; -fx-alignment: CENTER_LEFT; -fx-padding: 10; -fx-background-radius: 6; -fx-cursor: hand;"/>
+            <Button fx:id="btnSessions"   text="📅  Sessions"         onAction="#onSessions"
+                    prefWidth="180" style="-fx-background-color: #005555; -fx-text-fill: white; -fx-alignment: CENTER_LEFT; -fx-padding: 10; -fx-background-radius: 6; -fx-cursor: hand;"/>
+            <Button fx:id="btnPayments"   text="💳  Payments"         onAction="#onPayments"
+                    prefWidth="180" style="-fx-background-color: #005555; -fx-text-fill: white; -fx-alignment: CENTER_LEFT; -fx-padding: 10; -fx-background-radius: 6; -fx-cursor: hand;"/>
+            <Button fx:id="btnRegister"   text="🔐  User Accounts"    onAction="#onRegister"
+                    prefWidth="180" style="-fx-background-color: #005555; -fx-text-fill: white; -fx-alignment: CENTER_LEFT; -fx-padding: 10; -fx-background-radius: 6; -fx-cursor: hand;"/>
+
+            <Separator style="-fx-background-color: rgba(255,255,255,0.3);"/>
+
+            <Button text="🚪  Logout" onAction="#onLogout"
+                    prefWidth="180"
+                    style="-fx-background-color: #004444; -fx-text-fill: white; -fx-alignment: CENTER_LEFT; -fx-padding: 10; -fx-background-radius: 6; -fx-cursor: hand;"/>
+        </VBox>
+    </left>
+
+    <center>
+        <AnchorPane fx:id="contentPane"
+                    style="-fx-background-color: #e8f5e9; -fx-padding: 20;">
+            <VBox alignment="CENTER" spacing="15"
+                  AnchorPane.topAnchor="0" AnchorPane.bottomAnchor="0"
+                  AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0">
+                <Label text="Welcome to Serenity Mental Health Therapy Center"
+                       style="-fx-text-fill: #008080; -fx-font-size: 20px; -fx-font-weight: bold;"/>
+                <Label text="Select a module from the sidebar to get started."
+                       style="-fx-text-fill: #666; -fx-font-size: 14px;"/>
+            </VBox>
+        </AnchorPane>
+    </center>
+
+</BorderPane>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" spacing="20"
+      xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="lk.orm.project01.controller.HelloController"
+      style="-fx-background-color: #008080;">
+
+    <padding><Insets top="20" bottom="20" left="20" right="20"/></padding>
+
+    <Label text="Serenity Mental Health Therapy Center"
+           style="-fx-text-fill: white; -fx-font-size: 20px; -fx-font-weight: bold;"/>
+
+    <Label fx:id="welcomeText" text=""
+           style="-fx-text-fill: white; -fx-font-size: 14px;"/>
+
+    <Button text="Click Me!" onAction="#onHelloButtonClick"
+            style="-fx-background-color: #005555; -fx-text-fill: white; -fx-background-radius: 5; -fx-cursor: hand;"/>
+</VBox>
