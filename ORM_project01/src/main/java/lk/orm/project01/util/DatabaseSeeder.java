@@ -14,19 +14,19 @@ public class DatabaseSeeder {
     private static final TherapyProgrammeBO programmeBO =
         (TherapyProgrammeBO) BOFactory.getInstance().getBO(BOFactory.BOTypes.THERAPY_PROGRAMME);
 
-    /** Private constructor — static utility class */
+//    Private constructor — static utility class
     private DatabaseSeeder() {}
 
-    /**
-     * Runs all seed operations.
-     * Silently skips if data already exists (DuplicateEntryException is caught).
-     */
+//
+//     Runs all seed operations.
+//     Silently skips if data already exists (DuplicateEntryException is caught)
+
     public static void seed() {
         seedAdminUser();
         seedTherapyProgrammes();
     }
 
-    // ---- Seed Admin User ----
+    //  Seed Admin User
 
     private static void seedAdminUser() {
         try {
@@ -42,7 +42,7 @@ public class DatabaseSeeder {
         }
     }
 
-    // ---- Seed Therapy Programmes ----
+    // Seed Therapy Programmes
 
     private static void seedTherapyProgrammes() {
         TherapyProgrammeDTO[] programmes = {

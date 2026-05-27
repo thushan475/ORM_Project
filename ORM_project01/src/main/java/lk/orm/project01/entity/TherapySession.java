@@ -16,39 +16,37 @@ public class TherapySession {
     @Column(name = "session_id", nullable = false, unique = true, length = 10)
     private String sessionId;
 
-    /** Session date (stored as String for simplicity, e.g. "2024-06-15") */
     @Column(name = "session_date", nullable = false, length = 20)
     private String sessionDate;
 
-    /** Session time slot, e.g. "09:00 - 10:00" */
     @Column(name = "session_time", length = 30)
     private String sessionTime;
 
-    /** Status: SCHEDULED, COMPLETED, CANCELLED, RESCHEDULED */
+//   Status: SCHEDULED, COMPLETED, CANCELLED, RESCHEDULED
     @Column(name = "status", length = 20)
     private String status;
 
     @Column(name = "notes", columnDefinition = "TEXT")
     private String notes;
 
-    // ---- Relationships ----
+    //Relationships
 
-    /** Many sessions → one patient */
+//     Many sessions → one patient
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "patient_id", nullable = false)
     private Patient patient;
 
-    /** Many sessions → one therapist */
+//    Many sessions → one therapist
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "therapist_id", nullable = false)
     private Therapist therapist;
 
-    /** Many sessions → one therapy programme */
+//    Many sessions → one therapy programme
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "programme_id", nullable = false)
     private TherapyProgramme therapyProgramme;
 
-    // ---- Constructors ----
+    //Constructors
 
     public TherapySession() {}
 
@@ -65,8 +63,6 @@ public class TherapySession {
         this.therapist = therapist;
         this.therapyProgramme = therapyProgramme;
     }
-
-    // ---- Getters & Setters ----
 
     public String getSessionId() { return sessionId; }
     public void setSessionId(String sessionId) { this.sessionId = sessionId; }

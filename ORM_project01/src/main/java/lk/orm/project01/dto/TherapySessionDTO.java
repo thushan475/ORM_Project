@@ -14,8 +14,6 @@ public class TherapySessionDTO {
     private String programmeId;
     private String programmeName;
 
-    // ---- Constructors ----
-
     public TherapySessionDTO() {}
 
     public TherapySessionDTO(String sessionId, String sessionDate, String sessionTime,
@@ -35,8 +33,6 @@ public class TherapySessionDTO {
         this.programmeId = programmeId;
         this.programmeName = programmeName;
     }
-
-    // ---- Getters & Setters ----
 
     public String getSessionId() { return sessionId; }
     public void setSessionId(String sessionId) { this.sessionId = sessionId; }

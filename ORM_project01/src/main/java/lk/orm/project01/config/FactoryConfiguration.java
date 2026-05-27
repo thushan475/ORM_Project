@@ -11,14 +11,11 @@ import java.util.Properties;
 
 public class FactoryConfiguration {
 
-    // ---- Singleton instance ----
     private static FactoryConfiguration factoryConfiguration;
 
-    // ---- Hibernate SessionFactory ----
     private final SessionFactory sessionFactory;
 
     private FactoryConfiguration() {
-        // Load properties from hib.properties on the classpath
         Properties properties = new Properties();
         try {
             properties.load(
@@ -28,11 +25,10 @@ public class FactoryConfiguration {
             throw new ExceptionInInitializerError("Failed to load hib.properties: " + e.getMessage());
         }
 
-        // Build Hibernate Configuration
         Configuration configuration = new Configuration();
         configuration.setProperties(properties);
 
-        // ---- Register all entity classes ----
+        //  Register all entity classes
         configuration.addAnnotatedClass(Register.class);
         configuration.addAnnotatedClass(Patient.class);
         configuration.addAnnotatedClass(Therapist.class);

@@ -17,27 +17,27 @@ public class TherapistProgramme {
     @Column(name = "id")
     private Long id;
 
-    /** Date assigned to the programme */
+//    Date assigned to the programme
     @Column(name = "assigned_date", length = 20)
     private String assignedDate;
 
-    /** Role in the programme, e.g. "Lead Therapist", "Co-Therapist" */
+//    Role in the programme, "Lead Therapist", "Co-Therapist"
     @Column(name = "role_in_programme", length = 50)
     private String roleInProgramme;
 
-    // ---- Relationships ----
+    // Relationships
 
-    /** Many assignments → one therapist */
+//    Many assignments → one therapist
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "therapist_id", nullable = false)
     private Therapist therapist;
 
-    /** Many assignments → one therapy programme */
+//    Many assignments → one therapy programme
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "programme_id", nullable = false)
     private TherapyProgramme therapyProgramme;
 
-    // ---- Constructors ----
+    // Constructors
 
     public TherapistProgramme() {}
 
@@ -49,7 +49,7 @@ public class TherapistProgramme {
         this.therapyProgramme = therapyProgramme;
     }
 
-    // ---- Getters & Setters ----
+    //Getters & Setters
 
     public Long getId() { return id; }
     public void setId(Long id) { this.id = id; }

@@ -10,8 +10,6 @@ public class TherapistProgrammeDTO {
     private String programmeId;
     private String programmeName;
 
-    // ---- Constructors ----
-
     public TherapistProgrammeDTO() {}
 
     public TherapistProgrammeDTO(Long id, String assignedDate, String roleInProgramme,
@@ -26,7 +24,6 @@ public class TherapistProgrammeDTO {
         this.programmeName = programmeName;
     }
 
-    // ---- Getters & Setters ----
 
     public Long getId() { return id; }
     public void setId(Long id) { this.id = id; }

@@ -8,8 +8,6 @@ public class TherapyProgrammeDTO {
     private String duration;
     private double fee;
 
-    // ---- Constructors ----
-
     public TherapyProgrammeDTO() {}
 
     public TherapyProgrammeDTO(String programmeId, String name, String description,
@@ -20,8 +18,6 @@ public class TherapyProgrammeDTO {
         this.duration = duration;
         this.fee = fee;
     }
-
-    // ---- Getters & Setters ----
 
     public String getProgrammeId() { return programmeId; }
     public void setProgrammeId(String programmeId) { this.programmeId = programmeId; }

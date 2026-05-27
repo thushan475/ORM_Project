@@ -19,14 +19,14 @@ public class Register {
     @Column(name = "password", nullable = false, length = 255)
     private String password;
 
-    /** Role: ADMIN or RECEPTIONIST */
+//    Role: ADMIN or RECEPTIONIST
     @Column(name = "role", nullable = false, length = 20)
     private String role;
 
     @Column(name = "email", length = 100)
     private String email;
 
-    // ---- Constructors ----
+    // Constructors
 
     public Register() {}
 
@@ -37,7 +37,7 @@ public class Register {
         this.email = email;
     }
 
-    // ---- Getters & Setters ----
+    //Getters & Setters
 
     public String getUsername() { return username; }
     public void setUsername(String username) { this.username = username; }

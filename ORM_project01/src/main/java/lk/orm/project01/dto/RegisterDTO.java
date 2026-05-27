@@ -7,8 +7,6 @@ public class RegisterDTO {
     private String role;
     private String email;
 
-    // ---- Constructors ----
-
     public RegisterDTO() {}
 
     public RegisterDTO(String username, String password, String role, String email) {
@@ -17,8 +15,6 @@ public class RegisterDTO {
         this.role = role;
         this.email = email;
     }
-
-    // ---- Getters & Setters ----
 
     public String getUsername() { return username; }
     public void setUsername(String username) { this.username = username; }

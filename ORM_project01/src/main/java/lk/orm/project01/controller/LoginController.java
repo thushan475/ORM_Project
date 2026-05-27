@@ -23,7 +23,6 @@ public class LoginController {
     @FXML private Button        btnLogin;
     @FXML private Label         lblError;
 
-    // BO obtained via factory
     private final LoginBO loginBO =
         (LoginBO) BOFactory.getInstance().getBO(BOFactory.BOTypes.LOGIN);
 

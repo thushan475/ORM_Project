@@ -17,27 +17,23 @@ public class PatientProgramme {
     @Column(name = "id")
     private Long id;
 
-    /** Enrollment date */
+//     Enrollment date
     @Column(name = "enrolled_date", length = 20)
     private String enrolledDate;
 
-    /** Status: ACTIVE, COMPLETED, DROPPED */
+//    Status: ACTIVE, COMPLETED, DROPPED
     @Column(name = "status", length = 20)
     private String status;
 
-    // ---- Relationships ----
-
-    /** Many enrollments → one patient */
+//    Many enrollments → one patient
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "patient_id", nullable = false)
     private Patient patient;
 
-    /** Many enrollments → one therapy programme */
+//    Many enrollments → one therapy programme
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "programme_id", nullable = false)
     private TherapyProgramme therapyProgramme;
-
-    // ---- Constructors ----
 
     public PatientProgramme() {}
 
@@ -48,8 +44,6 @@ public class PatientProgramme {
         this.patient = patient;
         this.therapyProgramme = therapyProgramme;
     }
-
-    // ---- Getters & Setters ----
 
     public Long getId() { return id; }
     public void setId(Long id) { this.id = id; }

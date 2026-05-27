@@ -12,8 +12,6 @@ public class PaymentDTO {
     private String patientId;
     private String patientName;
 
-    // ---- Constructors ----
-
     public PaymentDTO() {}
 
     public PaymentDTO(String paymentId, double amount, String paymentDate,
@@ -29,8 +27,6 @@ public class PaymentDTO {
         this.patientId = patientId;
         this.patientName = patientName;
     }
-
-    // ---- Getters & Setters ----
 
     public String getPaymentId() { return paymentId; }
     public void setPaymentId(String paymentId) { this.paymentId = paymentId; }

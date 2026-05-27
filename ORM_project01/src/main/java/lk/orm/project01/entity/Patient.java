@@ -57,8 +57,6 @@ public class Patient {
     @OneToMany(mappedBy = "patient", cascade = CascadeType.ALL, fetch = FetchType.LAZY, orphanRemoval = true)
     private List<Payment> payments = new ArrayList<>();
 
-    // ---- Constructors ----
-
     public Patient() {}
 
     public Patient(String patientId, String name, String nic, String dob,
@@ -74,8 +72,6 @@ public class Patient {
         this.email = email;
         this.medicalHistory = medicalHistory;
     }
-
-    // ---- Getters & Setters ----
 
     public String getPatientId() { return patientId; }
     public void setPatientId(String patientId) { this.patientId = patientId; }

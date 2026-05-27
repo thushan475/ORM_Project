@@ -21,8 +21,6 @@ public class TherapistDTO {
         this.availability = availability;
     }
 
-    // ---- Getters & Setters ----
-
     public String getTherapistId() { return therapistId; }
     public void setTherapistId(String therapistId) { this.therapistId = therapistId; }
 

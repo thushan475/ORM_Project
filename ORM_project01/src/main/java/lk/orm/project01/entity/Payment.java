@@ -19,33 +19,33 @@ public class Payment {
     @Column(name = "amount", nullable = false)
     private double amount;
 
-    /** Payment date, e.g. "2024-06-15" */
+//    Payment date, e.g. "2024-06-15"
     @Column(name = "payment_date", length = 20)
     private String paymentDate;
 
-    /** Method: CASH, CARD, BANK_TRANSFER */
+//    Method: CASH, CARD, BANK_TRANSFER
     @Column(name = "payment_method", length = 30)
     private String paymentMethod;
 
-    /** Status: PENDING, COMPLETED, FAILED */
+//     Status: PENDING, COMPLETED, FAILED
     @Column(name = "status", length = 20)
     private String status;
 
-    /** Programme ID this payment is for */
+//    Programme ID this payment is for
     @Column(name = "programme_id", length = 10)
     private String programmeId;
 
     @Column(name = "description", length = 255)
     private String description;
 
-    // ---- Relationships ----
+    // Relationships
 
-    /** Many payments → one patient */
+//   Many payments → one patient
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "patient_id", nullable = false)
     private Patient patient;
 
-    // ---- Constructors ----
+    // Constructors
 
     public Payment() {}
 
@@ -61,8 +61,6 @@ public class Payment {
         this.description = description;
         this.patient = patient;
     }
-
-    // ---- Getters & Setters ----
 
     public String getPaymentId() { return paymentId; }
     public void setPaymentId(String paymentId) { this.paymentId = paymentId; }

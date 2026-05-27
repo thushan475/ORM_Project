@@ -34,17 +34,17 @@ public class Therapist {
     @Column(name = "availability", length = 50)
     private String availability;
 
-    // ---- Relationships ----
+    //  Relationships
 
-    /** One therapist → many therapy sessions */
+//     One therapist → many therapy sessions
     @OneToMany(mappedBy = "therapist", cascade = CascadeType.ALL, fetch = FetchType.LAZY, orphanRemoval = true)
     private List<TherapySession> therapySessions = new ArrayList<>();
 
-    /** One therapist → many programme assignments */
+//    One therapist → many programme assignments
     @OneToMany(mappedBy = "therapist", cascade = CascadeType.ALL, fetch = FetchType.LAZY, orphanRemoval = true)
     private List<TherapistProgramme> therapistProgrammes = new ArrayList<>();
 
-    // ---- Constructors ----
+//    Constructors
 
     public Therapist() {}
 
@@ -57,8 +57,6 @@ public class Therapist {
         this.email = email;
         this.availability = availability;
     }
-
-    // ---- Getters & Setters ----
 
     public String getTherapistId() { return therapistId; }
     public void setTherapistId(String therapistId) { this.therapistId = therapistId; }

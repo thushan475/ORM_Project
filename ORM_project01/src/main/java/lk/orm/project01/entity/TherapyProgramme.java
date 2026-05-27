@@ -31,7 +31,7 @@ public class TherapyProgramme {
     @Column(name = "fee", nullable = false)
     private double fee;
 
-    // ---- Relationships ----
+    // Relationships
 
     @OneToMany(mappedBy = "therapyProgramme", cascade = CascadeType.ALL, fetch = FetchType.LAZY, orphanRemoval = true)
     private List<PatientProgramme> patientProgrammes = new ArrayList<>();
