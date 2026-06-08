@@ -43,17 +43,17 @@ public class Patient {
     @Column(name = "medical_history", columnDefinition = "TEXT")
     private String medicalHistory;
 
-    // ---- Relationships ----
+    //  Relationships
 
-    /** One patient → many therapy sessions */
+//     One patient > many therapy sessions
     @OneToMany(mappedBy = "patient", cascade = CascadeType.ALL, fetch = FetchType.LAZY, orphanRemoval = true)
     private List<TherapySession> therapySessions = new ArrayList<>();
 
-    /** One patient → many programme enrollments */
+//     One patient > many programme enrollments
     @OneToMany(mappedBy = "patient", cascade = CascadeType.ALL, fetch = FetchType.LAZY, orphanRemoval = true)
     private List<PatientProgramme> patientProgrammes = new ArrayList<>();
 
-    /** One patient → many payments */
+//     One patient > many payments
     @OneToMany(mappedBy = "patient", cascade = CascadeType.ALL, fetch = FetchType.LAZY, orphanRemoval = true)
     private List<Payment> payments = new ArrayList<>();
 

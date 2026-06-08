@@ -27,12 +27,12 @@ public class TherapistProgramme {
 
     // Relationships
 
-//    Many assignments → one therapist
+//    Many assignments > one therapist
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "therapist_id", nullable = false)
     private Therapist therapist;
 
-//    Many assignments → one therapy programme
+//    Many assignments > one therapy programme
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "programme_id", nullable = false)
     private TherapyProgramme therapyProgramme;

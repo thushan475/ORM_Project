@@ -1,101 +1,87 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import javafx.geometry.Insets?>
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
 
-<AnchorPane xmlns="http://javafx.com/javafx/21"
-            xmlns:fx="http://javafx.com/fxml/1"
-            fx:controller="lk.orm.project01.controller.TherapySessionController"
-            prefHeight="580.0" prefWidth="700.0"
-            style="-fx-background-color: #e8f5e9;">
+<AnchorPane prefHeight="580.0" prefWidth="700.0" style="-fx-background-color: #e8f5e9;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.orm.project01.controller.TherapySessionController">
 
-    <VBox spacing="12" AnchorPane.topAnchor="10" AnchorPane.bottomAnchor="10"
-          AnchorPane.leftAnchor="10" AnchorPane.rightAnchor="10">
+    <VBox spacing="12" AnchorPane.bottomAnchor="10" AnchorPane.leftAnchor="10" AnchorPane.rightAnchor="10" AnchorPane.topAnchor="10">
 
-        <Label text="Therapy Session Management"
-               style="-fx-text-fill: #008080; -fx-font-size: 18px; -fx-font-weight: bold;"/>
+        <Label style="-fx-text-fill: #008080; -fx-font-size: 18px; -fx-font-weight: bold;" text="Therapy Session Management" />
 
-        <GridPane hgap="10" vgap="8"
-                  style="-fx-background-color: white; -fx-padding: 15; -fx-background-radius: 8; -fx-border-color: #008080; -fx-border-width: 1;">
+        <GridPane hgap="10" style="-fx-background-color: white; -fx-padding: 15; -fx-background-radius: 8; -fx-border-color: #008080; -fx-border-width: 1;" vgap="8">
             <columnConstraints>
-                <ColumnConstraints minWidth="110" prefWidth="110"/>
-                <ColumnConstraints hgrow="ALWAYS"/>
-                <ColumnConstraints minWidth="110" prefWidth="110"/>
-                <ColumnConstraints hgrow="ALWAYS"/>
+                <ColumnConstraints minWidth="110.0" prefWidth="110.0" />
+                <ColumnConstraints hgrow="NEVER" minWidth="200.0" prefWidth="280.0" />
+                <ColumnConstraints minWidth="110.0" prefWidth="110.0" />
+                <ColumnConstraints hgrow="NEVER" minWidth="200.0" prefWidth="280.0" />
             </columnConstraints>
 
-            <Label text="Session ID:"   style="-fx-text-fill: #008080;" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
-            <TextField fx:id="txtSessionId" editable="false"
-                       style="-fx-background-color: #f5f5f5; -fx-text-fill: black; -fx-border-color: #008080;"
-                       GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+            <Label style="-fx-text-fill: #008080;" text="Session ID:" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+            <TextField fx:id="txtSessionId" editable="false" prefHeight="30.0" prefWidth="280.0" style="-fx-background-color: #f5f5f5; -fx-text-fill: black; -fx-border-color: #008080;" GridPane.columnIndex="1" GridPane.rowIndex="0" />
 
-            <Label text="Date:"         style="-fx-text-fill: #008080;" GridPane.columnIndex="2" GridPane.rowIndex="0"/>
-            <TextField fx:id="txtSessionDate" promptText="YYYY-MM-DD"
-                       style="-fx-background-color: white; -fx-text-fill: black; -fx-border-color: #008080;"
-                       GridPane.columnIndex="3" GridPane.rowIndex="0"/>
+            <Label style="-fx-text-fill: #008080;" text="Date:" GridPane.columnIndex="2" GridPane.rowIndex="0" />
+            <TextField fx:id="txtSessionDate" prefHeight="30.0" prefWidth="280.0" promptText="YYYY-MM-DD" style="-fx-background-color: white; -fx-text-fill: black; -fx-border-color: #008080;" GridPane.columnIndex="3" GridPane.rowIndex="0" />
 
-            <Label text="Time Slot:"    style="-fx-text-fill: #008080;" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
-            <TextField fx:id="txtSessionTime" promptText="e.g. 09:00 - 10:00"
-                       style="-fx-background-color: white; -fx-text-fill: black; -fx-border-color: #008080;"
-                       GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+            <Label style="-fx-text-fill: #008080;" text="Time Slot:" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+            <TextField fx:id="txtSessionTime" prefHeight="30.0" prefWidth="280.0" promptText="e.g. 09:00 - 10:00" style="-fx-background-color: white; -fx-text-fill: black; -fx-border-color: #008080;" GridPane.columnIndex="1" GridPane.rowIndex="1" />
 
-            <Label text="Status:"       style="-fx-text-fill: #008080;" GridPane.columnIndex="2" GridPane.rowIndex="1"/>
-            <ComboBox fx:id="cmbStatus" prefWidth="160"
-                      style="-fx-background-color: white; -fx-border-color: #008080;"
-                      GridPane.columnIndex="3" GridPane.rowIndex="1"/>
+            <Label prefHeight="18.0" prefWidth="90.0" style="-fx-text-fill: #008080;" text="Status:" GridPane.columnIndex="2" GridPane.rowIndex="1" />
+            <ComboBox fx:id="cmbStatus" prefHeight="30.0" prefWidth="280.0" style="-fx-background-color: white; -fx-border-color: #008080;" GridPane.columnIndex="3" GridPane.rowIndex="1" />
 
-            <Label text="Patient:"      style="-fx-text-fill: #008080;" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
-            <ComboBox fx:id="cmbPatient" prefWidth="200"
-                      style="-fx-background-color: white; -fx-border-color: #008080;"
-                      GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+            <Label style="-fx-text-fill: #008080;" text="Patient:" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+            <ComboBox fx:id="cmbPatient" prefHeight="30.0" prefWidth="280.0" style="-fx-background-color: white; -fx-border-color: #008080;" GridPane.columnIndex="1" GridPane.rowIndex="2" />
 
-            <Label text="Therapist:"    style="-fx-text-fill: #008080;" GridPane.columnIndex="2" GridPane.rowIndex="2"/>
-            <ComboBox fx:id="cmbTherapist" prefWidth="200"
-                      style="-fx-background-color: white; -fx-border-color: #008080;"
-                      GridPane.columnIndex="3" GridPane.rowIndex="2"/>
+            <Label style="-fx-text-fill: #008080;" text="Therapist:" GridPane.columnIndex="2" GridPane.rowIndex="2" />
+            <ComboBox fx:id="cmbTherapist" prefHeight="30.0" prefWidth="280.0" style="-fx-background-color: white; -fx-border-color: #008080;" GridPane.columnIndex="3" GridPane.rowIndex="2" />
 
-            <Label text="Programme:"    style="-fx-text-fill: #008080;" GridPane.columnIndex="0" GridPane.rowIndex="3"/>
-            <ComboBox fx:id="cmbProgramme" prefWidth="200"
-                      style="-fx-background-color: white; -fx-border-color: #008080;"
-                      GridPane.columnIndex="1" GridPane.rowIndex="3"/>
+            <Label style="-fx-text-fill: #008080;" text="Programme:" GridPane.columnIndex="0" GridPane.rowIndex="3" />
+            <ComboBox fx:id="cmbProgramme" prefHeight="30.0" prefWidth="280.0" style="-fx-background-color: white; -fx-border-color: #008080;" GridPane.columnIndex="1" GridPane.rowIndex="3" />
 
-            <Label text="Notes:"        style="-fx-text-fill: #008080;" GridPane.columnIndex="2" GridPane.rowIndex="3"/>
-            <TextArea fx:id="txtNotes"  promptText="Session notes..."
-                      prefHeight="60" wrapText="true"
-                      style="-fx-background-color: white; -fx-text-fill: black; -fx-border-color: #008080;"
-                      GridPane.columnIndex="3" GridPane.rowIndex="3"/>
+            <Label style="-fx-text-fill: #008080;" text="Notes:" GridPane.columnIndex="2" GridPane.rowIndex="3" />
+            <TextArea fx:id="txtNotes" prefHeight="60.0" prefWidth="280.0" promptText="Session notes..." style="-fx-background-color: white; -fx-text-fill: black; -fx-border-color: #008080;" wrapText="true" GridPane.columnIndex="3" GridPane.rowIndex="3" />
+            <rowConstraints>
+                <RowConstraints />
+                <RowConstraints />
+                <RowConstraints />
+                <RowConstraints />
+            </rowConstraints>
         </GridPane>
 
-        <HBox spacing="10" alignment="CENTER_LEFT">
-            <Button text="Book"   onAction="#onBook"
-                    style="-fx-background-color: #008080; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 5; -fx-cursor: hand;" prefWidth="90"/>
-            <Button text="Update" onAction="#onUpdate"
-                    style="-fx-background-color: #00a0a0; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 5; -fx-cursor: hand;" prefWidth="90"/>
-            <Button text="Cancel Session" onAction="#onCancel"
-                    style="-fx-background-color: #006666; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 5; -fx-cursor: hand;" prefWidth="120"/>
-            <Button text="Clear"  onAction="#onClear"
-                    style="-fx-background-color: #009999; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 5; -fx-cursor: hand;" prefWidth="90"/>
-            <HBox HBox.hgrow="ALWAYS"/>
-            <Label text="Filter:" style="-fx-text-fill: #008080;"/>
-            <ComboBox fx:id="cmbFilterStatus" prefWidth="130"
-                      style="-fx-background-color: white; -fx-border-color: #008080;"/>
-            <Button text="Apply" onAction="#onFilter"
-                    style="-fx-background-color: #008080; -fx-text-fill: white; -fx-background-radius: 5; -fx-cursor: hand;"/>
+        <HBox alignment="CENTER_LEFT" spacing="10">
+            <Button onAction="#onBook" prefWidth="90" style="-fx-background-color: #008080; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 5; -fx-cursor: hand;" text="Book" />
+            <Button onAction="#onUpdate" prefWidth="90" style="-fx-background-color: #00a0a0; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 5; -fx-cursor: hand;" text="Update" />
+            <Button onAction="#onCancel" prefWidth="120" style="-fx-background-color: #006666; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 5; -fx-cursor: hand;" text="Cancel Session" />
+            <Button onAction="#onClear" prefWidth="90" style="-fx-background-color: #009999; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 5; -fx-cursor: hand;" text="Clear" />
+            <HBox HBox.hgrow="ALWAYS" />
+            <Label style="-fx-text-fill: #008080;" text="Filter:" />
+            <ComboBox fx:id="cmbFilterStatus" prefWidth="130.0" style="-fx-background-color: white; -fx-border-color: #008080;" />
+            <Button onAction="#onFilter" style="-fx-background-color: #008080; -fx-text-fill: white; -fx-background-radius: 5; -fx-cursor: hand;" text="Apply" />
         </HBox>
 
-        <TableView fx:id="tblSessions" VBox.vgrow="ALWAYS"
-                   style="-fx-background-color: white; -fx-border-color: #008080;">            <columns>
-            <TableColumn fx:id="colId"        text="ID"          prefWidth="70"/>
-            <TableColumn fx:id="colDate"      text="Date"        prefWidth="90"/>
-            <TableColumn fx:id="colTime"      text="Time"        prefWidth="110"/>
-            <TableColumn fx:id="colPatient"   text="Patient"     prefWidth="120"/>
-            <TableColumn fx:id="colTherapist" text="Therapist"   prefWidth="120"/>
-            <TableColumn fx:id="colProgramme" text="Programme"   prefWidth="130"/>
-            <TableColumn fx:id="colStatus"    text="Status"      prefWidth="100"/>
-        </columns>
+        <TableView fx:id="tblSessions" style="-fx-background-color: white; -fx-border-color: #008080;" VBox.vgrow="ALWAYS">
+            <columns>
+                <TableColumn fx:id="colId" prefWidth="70" text="ID" />
+                <TableColumn fx:id="colDate" prefWidth="90" text="Date" />
+                <TableColumn fx:id="colTime" prefWidth="110" text="Time" />
+                <TableColumn fx:id="colPatient" prefWidth="120" text="Patient" />
+                <TableColumn fx:id="colTherapist" prefWidth="120" text="Therapist" />
+                <TableColumn fx:id="colProgramme" prefWidth="130" text="Programme" />
+                <TableColumn fx:id="colStatus" prefWidth="100" text="Status" />
+            </columns>
             <placeholder>
-                <Label text="No sessions found." style="-fx-text-fill: #666;"/>
+                <Label style="-fx-text-fill: #666;" text="No sessions found." />
             </placeholder>
         </TableView>
 

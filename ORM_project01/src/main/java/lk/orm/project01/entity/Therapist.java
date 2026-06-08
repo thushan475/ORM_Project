@@ -36,11 +36,11 @@ public class Therapist {
 
     //  Relationships
 
-//     One therapist → many therapy sessions
+//     One therapist > many therapy sessions
     @OneToMany(mappedBy = "therapist", cascade = CascadeType.ALL, fetch = FetchType.LAZY, orphanRemoval = true)
     private List<TherapySession> therapySessions = new ArrayList<>();
 
-//    One therapist → many programme assignments
+//    One therapist > many programme assignments
     @OneToMany(mappedBy = "therapist", cascade = CascadeType.ALL, fetch = FetchType.LAZY, orphanRemoval = true)
     private List<TherapistProgramme> therapistProgrammes = new ArrayList<>();
 

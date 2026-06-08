@@ -25,12 +25,12 @@ public class PatientProgramme {
     @Column(name = "status", length = 20)
     private String status;
 
-//    Many enrollments → one patient
+//    Many enrollments > one patient
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "patient_id", nullable = false)
     private Patient patient;
 
-//    Many enrollments → one therapy programme
+//    Many enrollments >one therapy programme
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "programme_id", nullable = false)
     private TherapyProgramme therapyProgramme;

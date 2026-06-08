@@ -31,17 +31,17 @@ public class TherapySession {
 
     //Relationships
 
-//     Many sessions → one patient
+//     Many sessions > one patient
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "patient_id", nullable = false)
     private Patient patient;
 
-//    Many sessions → one therapist
+//    Many sessions > one therapist
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "therapist_id", nullable = false)
     private Therapist therapist;
 
-//    Many sessions → one therapy programme
+//    Many sessions > one therapy programme
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "programme_id", nullable = false)
     private TherapyProgramme therapyProgramme;

@@ -9,24 +9,17 @@ import lk.orm.project01.dto.TherapyProgrammeDTO;
 
 public class DatabaseSeeder {
 
-    private static final RegisterBO       registerBO =
-        (RegisterBO)       BOFactory.getInstance().getBO(BOFactory.BOTypes.REGISTER);
+    private static final RegisterBO registerBO =
+        (RegisterBO) BOFactory.getInstance().getBO(BOFactory.BOTypes.REGISTER);
     private static final TherapyProgrammeBO programmeBO =
         (TherapyProgrammeBO) BOFactory.getInstance().getBO(BOFactory.BOTypes.THERAPY_PROGRAMME);
 
-//    Private constructor — static utility class
     private DatabaseSeeder() {}
-
-//
-//     Runs all seed operations.
-//     Silently skips if data already exists (DuplicateEntryException is caught)
 
     public static void seed() {
         seedAdminUser();
         seedTherapyProgrammes();
     }
-
-    //  Seed Admin User
 
     private static void seedAdminUser() {
         try {
@@ -41,8 +34,6 @@ public class DatabaseSeeder {
             // User already exists — skip silently
         }
     }
-
-    // Seed Therapy Programmes
 
     private static void seedTherapyProgrammes() {
         TherapyProgrammeDTO[] programmes = {
